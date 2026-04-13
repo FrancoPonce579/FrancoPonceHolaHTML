@@ -1,0 +1,137 @@
+<!DOCTYPE HTML>
+<html lang="en">
+   <nav>
+    <head>
+
+    <ul>
+        <li><a href="/index.html">Inicio</a></li>
+        <li><a href="/proyectos.html">Proyectos</a></li>
+        <li><a href="/contacto.html">Contacto</a></li>
+    </ul>  
+    </nav>   
+    </head>
+ <main>
+    <h2>Explorador de Proyectos</h2></h2>
+  <aside>
+          <h3>Filtros</h3>
+          <fieldset>
+            <legend>Categoría</legend>
+            <select name="categoria" aria-label="Filtrar por categoría">
+              <option value="">Todas las categorías</option>
+              <option value="ciencias-naturales">Ciencias Naturales</option>
+              <option value="tecnologia">Tecnología</option>
+              <option value="lengua-literatura">Lengua y Literatura</option>
+              <option value="arte">Arte</option>
+            </select>
+          </fieldset>
+
+
+           <fieldset>
+            <legend>Año</legend>
+            <select name="anio" aria-label="Filtrar por año">
+              <option value="">Todos los años</option>
+              <option value="2024">2024</option>
+              <option value="2025">2025</option>
+            </select>
+          </fieldset>
+
+            <fieldset>
+            <legend>Estado</legend>
+            <select name="estado" aria-label="Filtrar por estado">
+              <option value="">Todos los estados</option>
+              <option value="en-curso">En curso</option>
+              <option value="finalizado">Finalizado</option>
+            </select>
+          </fieldset>
+        </aside>
+
+          <section>
+          <h3>Listado de Proyectos</h3>
+          <article>
+            <h2>Huerta Escolar Sustentable</h2>
+            <img src="/placeholder.svg" alt="Fotografía de la huerta escolar con estudiantes cultivando verduras" />
+            <p>
+              Proyecto interdisciplinario donde los estudiantes diseñan, construyen y mantienen
+              una huerta orgánica en el patio de la escuela, aprendiendo sobre ciclos biológicos,
+              nutrición y sustentabilidad ambiental.
+            </p>
+            <p><strong>Categoría:</strong> Ciencias Naturales</p>
+            <p><strong>Estado:</strong> En curso</p>
+            <p><strong>Año:</strong> 2025</p>
+            <a href="/detalle">Ver detalle</a>
+          </article>
+
+
+             <article>
+            <h2>Robótica Educativa con Arduino</h2>
+            <img src="/placeholder.svg" alt="Robot construido por estudiantes usando placas Arduino y sensores" />
+            <p>
+              Los alumnos aprenden programación y electrónica básica construyendo robots
+              con Arduino. El proyecto culminó con una competencia interescolar donde
+              los equipos presentaron sus prototipos funcionales.
+            </p>
+            <p><strong>Categoría:</strong> Tecnología</p>
+            <p><strong>Estado:</strong> Finalizado</p>
+            <p><strong>Año:</strong> 2024</p>
+            <a href="/detalle">Ver detalle</a>
+          </article>
+
+             <article>
+            <h2>Biblioteca Digital Comunitaria</h2>
+            <img src="/placeholder.svg" alt="Estudiantes usando tablets para acceder a la biblioteca digital" />
+            <p>
+              Creación de una plataforma digital donde los estudiantes digitalizan, catalogan
+              y comparten libros y recursos educativos con la comunidad escolar, fomentando
+              el hábito de la lectura y el acceso libre al conocimiento.
+
+    </p>
+            <p><strong>Categoría:</strong> Lengua y Literatura</p>
+            <p><strong>Estado:</strong> En curso</p>
+            <p><strong>Año:</strong> 2025</p>
+            <a href="/detalle">Ver detalle</a>
+          </article>
+          <article>
+            <h2>Observatorio Meteorológico Escolar</h2>
+            <img src="/placeholder.svg" alt="Estación meteorológica instalada en el patio de la escuela con instrumentos de medición" />
+            <p>
+              Instalación de una estación meteorológica en la escuela para que los estudiantes
+              registren datos climáticos diarios, analicen patrones del tiempo y comprendan
+              fenómenos atmosféricos de manera práctica.
+            </p>
+            <p><strong>Categoría:</strong> Ciencias Naturales</p>
+            <p><strong>Estado:</strong> Finalizado</p>
+            <p><strong>Año:</strong> 2024</p>
+            <a href="/detalle">Ver detalle</a>
+          </article>
+          <article>
+            <h2>Muestra de Arte y Cultura Regional</h2>
+            <img src="/placeholder.svg" alt="Exposición de pinturas y esculturas realizadas por estudiantes inspiradas en la cultura regional" />
+            <p>
+              Los estudiantes investigan tradiciones culturales de la región y las expresan
+              a través de diversas disciplinas artísticas: pintura, escultura, música y teatro,
+              organizando una muestra abierta a toda la comunidad.
+            </p>
+            <p><strong>Categoría:</strong> Arte</p>
+            <p><strong>Estado:</strong> En curso</p>
+            <p><strong>Año:</strong> 2025</p>
+            <a href="/detalle">Ver detalle</a>
+          </article>
+        </section>
+      </main>
+      <footer>
+        <p>&copy; 2025 Plataforma de Proyectos Escolares. Todos los derechos reservados.</p>
+        <address>
+          Contacto: <a href="mailto:info@proyectosescolares.edu.ar">info@proyectosescolares.edu.ar</a>
+        </address>
+      </footer>
+    </>
+  );
+};
+  export default Proyectos;
+
+
+
+ 
+
+
+</html>
